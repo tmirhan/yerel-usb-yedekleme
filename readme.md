@@ -60,10 +60,6 @@ Ek olarak okunamayan veya tarama sırasında değişen dosyalar **Hata** olarak 
 6. Sonuçları inceleyin. İsterseniz **Raporu CSV indir** ile dışa aktarın.
 7. Dosyaları USB'ye elle siz kopyalayın — uygulama bunu yapmaz.
 
-## Ekran görüntüsü
-
-`![Karşılaştırma sonucu](ekran-goruntusu.png)`
-
 ## Lisans
 
 [MIT](LICENSE)
