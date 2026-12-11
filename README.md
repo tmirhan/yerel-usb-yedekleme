@@ -34,6 +34,8 @@ Ek olarak okunamayan veya tarama sırasında değişen dosyalar **Hata** olarak 
 - **CSV raporu** — Türkçe Excel ile uyumlu, noktalı virgülle ayrılmış UTF-8 rapor.
 - **Sıfır bağımlılık** — internet, CDN, harici kütüphane yok. Tek `index.html` dosyası.
 - **Açık ve koyu tema** — sistem tercihine göre otomatik uyum sağlar.
+- **Hızlı Mod** — 100 GB üzeri devasa klasörlerde sadece boyut ve tarih kontrolü yaparak saniyeler içinde sonuç verir.
+- **Yüksek Performans** — Derin tarama (SHA-256) modunda 8 eşzamanlı okuma ile disk hızını maksimize eder.
 
 ## Gizlilik ve güvenlik
 
